@@ -139,15 +139,15 @@ const Home = () => {
               <div className="contact-details">
                 <div className="contact-item">
                   <Mail className="contact-item-icon" size={24} />
-                  <span>support@sthalavrikshum.com</span>
+                  <span>sakthipallavi@gmail.com</span>
                 </div>
                 <div className="contact-item">
                   <Phone className="contact-item-icon" size={24} />
-                  <span>+91 98765 43210</span>
+                  <span>+91 9789024466</span>
                 </div>
                 <div className="contact-item">
                   <MapPin className="contact-item-icon" size={24} />
-                  <span>123 Nature Grove, Wellness Avenue, Chennai, India</span>
+                  <span>Villa 154, VGN Platina, Ambigai Nagar, Thiruverkadu Main Road, Ayapaakam, Chennai 600077.</span>
                 </div>
               </div>
             </div>
