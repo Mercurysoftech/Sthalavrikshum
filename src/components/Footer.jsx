@@ -47,6 +47,7 @@ const Footer = () => {
             <ul>
               <li><Link to="/privacy-policy">Privacy Policy</Link></li>
               <li><Link to="/refund-policy">Refund & Cancellation Policy</Link></li>
+              <li><Link to="/shipping-delivery-policy">Shipping & Delivery Policy</Link></li>
               <li><Link to="/terms-conditions">Terms & Conditions</Link></li>
             </ul>
           </div>
