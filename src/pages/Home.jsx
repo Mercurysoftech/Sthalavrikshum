@@ -89,36 +89,80 @@ const Home = () => {
         <div className="container">
           <h2 className="section-title">Our Products</h2>
           <p style={{ textAlign: 'center', maxWidth: '600px', margin: '0 auto 3rem', color: 'var(--color-text-muted)', fontSize: '1.1rem' }}>
-            Experience our range of premium, earth-friendly offerings tailored for your well-being.
+            Explore our carefully curated range of natural products crafted for beauty, wellness, and aromatic care.
           </p>
           
           <div className="products-grid">
             <div className="product-card">
-              <div className="product-icon">✨</div>
-              <h3>Natural Beauty Products</h3>
-              <p>Nourish your skin with our pure, plant-based skincare and cosmetics designed for lasting radiance.</p>
-            </div>
-            
-            <div className="product-card">
-              <div className="product-icon">🌸</div>
-              <h3>Aroma</h3>
-              <p>Transform your space and mood with our soothing, natural essential oils and aromatic blends.</p>
-            </div>
-            
-            <div className="product-card">
-              <div className="product-icon">
-                <Heart size={32} />
+              <div className="product-icon">🌿</div>
+              <h3>Beauty Care</h3>
+              <p>Curated formulations for skincare, haircare, and everyday wellness essentials.</p>
+              <div className="product-list">
+                <h4>Skincare</h4>
+                <ul>
+                  <li>Cold process soaps</li>
+                  <li>Herbal bath powder</li>
+                  <li>Gel moisturizers</li>
+                  <li>Lip balm</li>
+                  <li>Rosemary hydrosol</li>
+                  <li>Rose hydrosol</li>
+                  <li>Skin brightening pack</li>
+                  <li>Pavithram face wash</li>
+                  <li>Body lotion</li>
+                </ul>
               </div>
-              <h3>Natural Health Care</h3>
-              <p>Support your body's wellness with our trusted traditional remedies and health supplements.</p>
             </div>
-            
+
             <div className="product-card">
-              <div className="product-icon">
-                <Coffee size={32} />
+              <div className="product-icon">💆‍♀️</div>
+              <h3>Hair Care</h3>
+              <p>Nourish your hair with botanical oils, combs, and natural packs.</p>
+              <div className="product-list">
+                <ul>
+                  <li>Narayani hair oil</li>
+                  <li>Neem combs</li>
+                  <li>Hair booster pack</li>
+                  <li>Herbal henna powder</li>
+                  <li>Aloe vera gel</li>
+                  <li>Neem gel</li>
+                  <li>Rosemary hydrosol</li>
+                </ul>
               </div>
-              <h3>Natural Food Products</h3>
-              <p>Wholesome, unadulterated food products to nourish you from the inside out.</p>
+            </div>
+
+            <div className="product-card">
+              <div className="product-icon">🧘‍♂️</div>
+              <h3>Wellness Essentials</h3>
+              <p>Daily self-care essentials designed to support holistic well-being.</p>
+              <div className="product-list">
+                <ul>
+                  <li>Bamboo toothbrush</li>
+                  <li>Bamboo toothbrush kids</li>
+                  <li>Tongue cleaner bamboo</li>
+                  <li>Seed pencils</li>
+                  <li>Loofah</li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="product-card">
+              <div className="product-icon">🕯️</div>
+              <h3>Aromatherapy</h3>
+              <p>Create calming spaces with our aromatic incense, diffusers, and soothing wax products.</p>
+              <div className="product-list">
+                <ul>
+                  <li>Yankee scented soy candle</li>
+                  <li>Aroma wax fresheners</li>
+                  <li>Hanging diffuser perfumes</li>
+                  <li>Agarbathis / incense sticks</li>
+                  <li>Aroma droop sticks</li>
+                  <li>Aroma camphor cone</li>
+                  <li>Bhimseni camphor flakes</li>
+                  <li>Ceramic diffuser</li>
+                  <li>Herbal cup sambrani</li>
+                  <li>Aroma wax tart</li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
